@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Algo>
-    <description courant="FIN_SINON" texte=""/>
+    <description courant="AFFICHER formule" texte=""/>
     <extension extnom="inactif"/>
     <fonction fctetat="inactif" fctcode=""/>
     <F2 F2defaut="" F2para="" F2lignes="" F2etat="inactif"/>
@@ -29,6 +29,7 @@
     <item code="100#declarationsvariables" algoitem="VARIABLES">
         <item code="1#NOMBRE#résultat" algoitem="résultat EST_DU_TYPE NOMBRE"/>
         <item code="1#NOMBRE#X" algoitem="X EST_DU_TYPE NOMBRE"/>
+        <item code="1#NOMBRE#formule" algoitem="formule EST_DU_TYPE NOMBRE"/>
     </item>
     <item code="101#debutalgo" algoitem="DEBUT_ALGORITHME">
         <item code="2#X#pasliste" algoitem="LIRE X"/>
@@ -41,6 +42,9 @@
                 <item code="5#résultat#Som(X)#pasliste" algoitem="résultat PREND_LA_VALEUR Som(X)"/>
                 <item code="4#La somme est : #0" algoitem="AFFICHER &quot;La somme est : &quot;"/>
                 <item code="3#résultat#0#pasliste" algoitem="AFFICHER résultat"/>
+                <item code="5#formule#X*(X+1)/2#pasliste" algoitem="formule PREND_LA_VALEUR X*(X+1)/2"/>
+                <item code="4#Verification avec la formule X(X+1)/2 : #0" algoitem="AFFICHER &quot;Verification avec la formule X(X+1)/2 : &quot;"/>
+                <item code="3#formule#0#pasliste" algoitem="AFFICHER formule"/>
                 <item code="11#finsinon" algoitem="FIN_SINON"/>
             </item>
         </item>
