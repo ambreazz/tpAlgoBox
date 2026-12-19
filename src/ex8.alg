@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Algo>
-    <description courant="AFFICHER résultat" texte=""/>
+    <description courant="FIN_SINON" texte=""/>
     <extension extnom="inactif"/>
     <fonction fctetat="inactif" fctcode=""/>
     <F2 F2defaut="" F2para="" F2lignes="" F2etat="inactif"/>
@@ -32,9 +32,18 @@
     </item>
     <item code="101#debutalgo" algoitem="DEBUT_ALGORITHME">
         <item code="2#X#pasliste" algoitem="LIRE X"/>
-        <item code="5#résultat#Som(X)#pasliste" algoitem="résultat PREND_LA_VALEUR Som(X)"/>
-        <item code="4#La somme est : #0" algoitem="AFFICHER &quot;La somme est : &quot;"/>
-        <item code="3#résultat#0#pasliste" algoitem="AFFICHER résultat"/>
+        <item code="6#X&lt;1" algoitem="SI (X&lt;1) ALORS">
+            <item code="7#debutsi" algoitem="DEBUT_SI"/>
+            <item code="4#Erreur : X doit etre superieur ou egal a 1#0" algoitem="AFFICHER &quot;Erreur : X doit etre superieur ou egal a 1&quot;"/>
+            <item code="8#finsi" algoitem="FIN_SI"/>
+            <item code="9#sinon" algoitem="SINON">
+                <item code="10#debutsinon" algoitem="DEBUT_SINON"/>
+                <item code="5#résultat#Som(X)#pasliste" algoitem="résultat PREND_LA_VALEUR Som(X)"/>
+                <item code="4#La somme est : #0" algoitem="AFFICHER &quot;La somme est : &quot;"/>
+                <item code="3#résultat#0#pasliste" algoitem="AFFICHER résultat"/>
+                <item code="11#finsinon" algoitem="FIN_SINON"/>
+            </item>
+        </item>
     </item>
     <item code="102#finalgo" algoitem="FIN_ALGORITHME"/>
 </Algo>
