@@ -32,7 +32,7 @@
     </item>
     <item code="101#debutalgo" algoitem="DEBUT_ALGORITHME">
         <item code="2#X#pasliste" algoitem="LIRE X"/>
-        <item code="5#résultat#X+(X-1)+(X-1)#pasliste" algoitem="résultat PREND_LA_VALEUR X+(X-1)+(X-1)"/>
+        <item code="5#résultat#Som(X)#pasliste" algoitem="résultat PREND_LA_VALEUR Som(X)"/>
         <item code="4#La somme est : #0" algoitem="AFFICHER &quot;La somme est : &quot;"/>
         <item code="3#résultat#0#pasliste" algoitem="AFFICHER résultat"/>
     </item>
